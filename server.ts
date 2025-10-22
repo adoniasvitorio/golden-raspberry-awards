@@ -1,13 +1,13 @@
 import express, { Request, Response, NextFunction } from 'express';
 
-// import routes from './routes';
+import routes from './routes';
 // import { errorHandler } from './middlewares/errorHandler';
 
 const app = express();
 const PORT = process.env.PORT ? Number(process.env.PORT) : 3000;
 
 app.use(express.json());
-// app.use('/api', routes);
+app.use('/api', routes);
 // app.use(errorHandler);
 
 // basic error handling middleware
