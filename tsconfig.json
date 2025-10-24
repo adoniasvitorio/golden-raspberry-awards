@@ -1,19 +1,16 @@
 {
     "compilerOptions": {
         "target": "ES2022",
-        "module": "CommonJS",
+        "module": "nodenext",
         "lib": ["ES2022"],
         "outDir": "./dist",
-        "rootDir": "./src",
+        "rootDir": "./",
         "strict": true,
         "esModuleInterop": true,
-        "skipLibCheck": true,
-        "forceConsistentCasingInFileNames": true,
-        "moduleResolution": "node",
-        "resolveJsonModule": true,
+        "moduleResolution": "nodenext",
         "allowJs": false,
         "noEmitOnError": true
     },
-    "include": ["src"],
+    "include": ["src", "tests", "server.ts"],
     "exclude": ["node_modules", "dist"]
 }
